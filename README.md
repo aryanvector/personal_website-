@@ -1,4 +1,4 @@
-# Aryan Sen Â· Portfolio
+# Aryan Sen
 
 **Building AI You Can Trace**  
 *From Source to Answer*
