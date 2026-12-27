@@ -61,6 +61,21 @@
       "outcome": "Check an AI answer against records from both houses of Parliament."
     },
     {
+      "title": "Travel Support Agent",
+      "tag": "AI / Travel",
+      "year": "2026",
+      "description": "I used LangGraph to route questions to specialist agents and pause sensitive requests for human approval.",
+      "stack": [
+        "FastAPI",
+        "LangGraph",
+        "Ateve",
+        "Pinecone"
+      ],
+      "link": "https://github.com/aryanvector/Travel-Tourism-Customer-Support-Multi-Agent-System",
+      "image": "/projects/travel-support.webp",
+      "outcome": "Check visa updates and travel disruptions against cited sources."
+    },
+    {
       "title": "Corporate Decoder",
       "tag": "AI / IT support",
       "year": "2026",

@@ -144,6 +144,7 @@ html.lenis, html.lenis body { height: auto; }
   display: grid; grid-template-columns: 1.05fr 1fr; transform-origin: top center; box-shadow: 0 -30px 60px rgba(0, 0, 0, 0.6); }
 .card .poster { position: relative; overflow: hidden; }
 .card .poster img { position: absolute; inset: 0 22px; width: calc(100% - 44px); height: 100%; object-fit: cover; object-position: center top; }
+.card .poster img[src="/projects/travel-support.webp"],
 .card .poster img[src="/projects/cutlink.webp"] { object-position: left top; }
 .card .poster .art { position: absolute; inset: 0; background: radial-gradient(ellipse at 30% 10%, rgba(247, 231, 196, 0.22), transparent 55%), radial-gradient(ellipse at 80% 90%, rgba(107, 76, 34, 0.5), transparent 60%), linear-gradient(160deg, #1d1610, #070605); }
 .card .poster .num { position: absolute; left: 28px; bottom: -0.12em; font: 400 clamp(160px, 22vw, 300px)/1 var(--display); }

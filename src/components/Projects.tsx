@@ -15,7 +15,7 @@ export function Projects() {
         <motion.div className="eyebrow" variants={blurUp} {...inView}>{num("work")} / Selected work</motion.div>
         <Title text="Now showing" />
       </div>
-      <motion.p variants={blurUp} {...inView}>Scroll through three projects. Each one links to its source code.</motion.p>
+      <motion.p variants={blurUp} {...inView}>Scroll through {n} projects. Each one links to its source code.</motion.p>
     </div>
     <div className="stack" ref={ref}>
       {P.projects.map((p, i) => <Card key={p.title} p={p} i={i} n={n} progress={scrollYProgress} />)}
