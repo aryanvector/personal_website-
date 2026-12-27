@@ -5,7 +5,7 @@
 
 I build tools that let people check where an answer came from. This portfolio follows the work from a question about Parliament to the records behind an answer, then into IT support and link analytics.
 
-![Aryan Sen under the gold spotlight beside the portfolio headline](docs/screenshots/home.jpg)
+![Aryan Sen - Engineering AI That Holds Up, Built From Scratch](docs/screenshots/cover.png)
 
 ## Selected work
 
