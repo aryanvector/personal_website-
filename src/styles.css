@@ -148,6 +148,10 @@ html.lenis, html.lenis body { height: auto; }
 .card .poster .art { position: absolute; inset: 0; background: radial-gradient(ellipse at 30% 10%, rgba(247, 231, 196, 0.22), transparent 55%), radial-gradient(ellipse at 80% 90%, rgba(107, 76, 34, 0.5), transparent 60%), linear-gradient(160deg, #1d1610, #070605); }
 .card .poster .num { position: absolute; left: 28px; bottom: -0.12em; font: 400 clamp(160px, 22vw, 300px)/1 var(--display); }
 .card .poster .rays { position: absolute; inset: 0; background: repeating-linear-gradient(100deg, transparent 0 40px, rgba(255, 240, 214, 0.03) 40px 41px); }
+.project-actions { display: flex; gap: 12px; flex-wrap: wrap; }
+@media (max-width: 560px) {
+  .project-actions .btn { padding: 13px 12px; letter-spacing: .1em; gap: 6px; }
+}
 .card .info { padding: clamp(28px, 4vw, 56px); display: flex; flex-direction: column; justify-content: space-between; border-left: 1px solid var(--line); }
 .card .meta { display: flex; justify-content: space-between; font: 500 10px/1 var(--sans); letter-spacing: 0.3em; text-transform: uppercase; color: var(--gold-2); }
 .card h3 { font: 400 clamp(44px, 5.4vw, 84px)/0.9 var(--display); margin: 26px 0 18px; text-transform: uppercase; }

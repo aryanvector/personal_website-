@@ -49,7 +49,10 @@ function Card({ p, i, n, progress }: { p: Project; i: number; n: number; progres
           <p className="desc">{p.description}</p>
           <div className="chips">{p.stack.map((s) => <span key={s}>{s}</span>)}</div>
         </div>
-        {p.link && <a className="btn" href={p.link} target="_blank" rel="noreferrer" style={{ alignSelf: "flex-start" }}>View on GitHub <span className="arrow">↗</span></a>}
+        <div className="project-actions">
+          {p.demo && <a className="btn" href={p.demo} target="_blank" rel="noreferrer">Live demo <span className="arrow">↗</span></a>}
+          {p.link && <a className={p.demo ? "btn ghost" : "btn"} href={p.link} target="_blank" rel="noreferrer">{p.demo ? "GitHub" : "View on GitHub"} <span className="arrow">↗</span></a>}
+        </div>
       </div>
       <motion.div className="card-light" style={{ background: light }} />
       <motion.div style={{ position: "absolute", inset: 0, background: "#000", opacity: dim, pointerEvents: "none" }} />
