@@ -1,7 +1,7 @@
 # Aryan Sen
 
-**Building AI You Can Trace**  
-*From Source to Answer*
+**Engineering AI That Holds Up**  
+*Built From Scratch*
 
 I build tools that let people check where an answer came from. This portfolio follows the work from a question about Parliament to the records behind an answer, then into IT support and link analytics.
 
