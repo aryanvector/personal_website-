@@ -1,0 +1,202 @@
+{
+  "name": "Aryan Sen",
+  "brand": "ARYAN.",
+  "headline": [
+    "BUILDING AI",
+    "YOU CAN",
+    "TRACE"
+  ],
+  "roles": [
+    "Software Engineer",
+    "AI Developer",
+    "Percussionist"
+  ],
+  "intro": "Ask what happened in Parliament or how to fix a VPN, then open the records or guides behind the answer.",
+  "tagline": [
+    "From Source",
+    "to Answer"
+  ],
+  "signature": "Aryan",
+  "media": {
+    "heroVideo": "/aryan-walk-open.mp4",
+    "heroPoster": "/aryan-portrait-still.jpg",
+    "heroVideoLoop": false,
+    "heroImage": "/aryan-portrait-still.jpg",
+    "photo": "/aryan-kurta.png",
+    "resume": ""
+  },
+  "about": {
+    "title": "I had my doubts. I also had my own back.",
+    "paragraphs": [
+      "As a kid, I wondered how a twist of the wrist could set a motorcycle in motion. Years later, watching ChatGPT answer my questions, I had the same thought. How does that work?",
+      "I started reading about neural networks and language models. When I doubted I could figure it all out, I picked one smaller question and followed it as far as I could.",
+      "One question shaped JanSansad. If AI tells me what happened in Parliament, how can I check? I built a way to follow an answer back to the record and read it for myself."
+    ],
+    "facts": [
+      {
+        "label": "Focus",
+        "value": "AI search and full-stack development"
+      },
+      {
+        "label": "Research question",
+        "value": "How does narrowing a search change the evidence it finds?"
+      }
+    ]
+  },
+  "projects": [
+    {
+      "title": "JanSansad",
+      "tag": "Civic tech",
+      "year": "2026",
+      "description": "I extended Lok Sabha search to Rajya Sabha and added bilingual queries.",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "Qdrant",
+        "Gemini"
+      ],
+      "link": "https://github.com/aryanvector/JanSansad",
+      "image": "/projects/jansansad.webp",
+      "outcome": "Check an AI answer against records from both houses of Parliament."
+    },
+    {
+      "title": "Corporate Decoder",
+      "tag": "AI / IT support",
+      "year": "2026",
+      "description": "I built a workflow that searches internal guides twice before falling back to the web.",
+      "stack": [
+        "FastAPI",
+        "LangGraph",
+        "Pinecone",
+        "Tavily"
+      ],
+      "link": "https://github.com/aryanvector/corporate-decoder-agentic-rag",
+      "image": "/projects/corporate-decoder.webp",
+      "outcome": "See when an IT answer relies on the web."
+    },
+    {
+      "title": "CutLink",
+      "tag": "Full stack",
+      "year": "2026",
+      "description": "I used Redis for redirects and moved click analytics into BullMQ jobs.",
+      "stack": [
+        "React",
+        "Express",
+        "Redis",
+        "BullMQ"
+      ],
+      "link": "https://github.com/aryanvector/CutLink",
+      "image": "/projects/cutlink.webp",
+      "outcome": "Track where clicks come from without slowing down redirects."
+    }
+  ],
+  "skills": [
+    {
+      "group": "Languages",
+      "items": [
+        "Python",
+        "TypeScript",
+        "JavaScript"
+      ]
+    },
+    {
+      "group": "Frontend",
+      "items": [
+        "React",
+        "Next.js"
+      ]
+    },
+    {
+      "group": "Backend",
+      "items": [
+        "FastAPI",
+        "Node.js",
+        "Express"
+      ]
+    },
+    {
+      "group": "AI",
+      "items": [
+        "LangGraph",
+        "Gemini",
+        "Qdrant",
+        "Pinecone"
+      ]
+    },
+    {
+      "group": "Data & jobs",
+      "items": [
+        "MongoDB",
+        "Redis",
+        "BullMQ",
+        "Docker"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "period": "2007–2020",
+      "role": "St. Xavier’s High School (ICSE)",
+      "place": "Raipur",
+      "points": [
+        "I learned to ask how things work."
+      ]
+    },
+    {
+      "period": "2020–2022",
+      "role": "Ryan International School (ICSE)",
+      "place": "Raipur",
+      "points": [
+        "I started tracing how a twist of the throttle makes a motorcycle move."
+      ]
+    },
+    {
+      "period": "2023–Present",
+      "role": "Vellore Institute of Technology, Bhopal",
+      "place": "Integrated M.Tech in Computer Science (Artificial Intelligence and Machine Learning)",
+      "points": [
+        "At VIT Bhopal, I put what I learned about AI and full-stack development into practice."
+      ],
+      "projects": [
+        {
+          "title": "JanSansad",
+          "note": "I extended search from Lok Sabha to Rajya Sabha and added support for questions in two languages."
+        },
+        {
+          "title": "Corporate Decoder",
+          "note": "I built a workflow that retries the internal search when evidence is weak before turning to the web."
+        },
+        {
+          "title": "CutLink",
+          "note": "I used Redis to look up destinations quickly and moved click analytics into background jobs with BullMQ."
+        }
+      ]
+    }
+  ],
+  "contact": {
+    "heading": [
+      "LET'S MAKE",
+      "THE NEXT SCENE"
+    ],
+    "text": "Have a project, a role or an idea? My inbox is open.",
+    "email": "",
+    "links": [
+      {
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/aryan1029/"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/aryanvector"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/nvn.aryxn/"
+      },
+      {
+        "label": "Gmail",
+        "url": "https://mail.google.com/mail/?view=cm&fs=1&to=aryansen8421%40gmail.com"
+      }
+    ]
+  }
+}
