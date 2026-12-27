@@ -72,7 +72,8 @@
         "Pinecone"
       ],
       "link": "https://github.com/aryanvector/Travel-Tourism-Customer-Support-Multi-Agent-System",
-      "image": "/projects/travel-support.webp",
+      "image": "/projects/travel-architecture.png",
+      "diagram": true,
       "outcome": "Check visa updates and travel disruptions against cited sources."
     },
     {

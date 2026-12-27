@@ -35,7 +35,12 @@ function Card({ p, i, n, progress }: { p: Project; i: number; n: number; progres
       onMouseMove={(e) => { const r = e.currentTarget.getBoundingClientRect(); mx.set((e.clientX - r.left) / r.width); my.set((e.clientY - r.top) / r.height); }}
       onMouseLeave={() => { mx.set(0.5); my.set(0.5); }}>
       <div className="poster">
-        {p.image ? <img src={p.image} alt={p.title} /> : <><div className="art" /><div className="rays" /><motion.div className="num gold" style={{ y: numY }}>{no}</motion.div></>}
+        {p.diagram ? (
+          <a className="diagram-link" href={p.image} target="_blank" rel="noreferrer">
+            <img src={p.image} alt={p.title + " multi-agent architecture"} />
+            <span>View full diagram ↗</span>
+          </a>
+        ) : p.image ? <img src={p.image} alt={p.title} /> : <><div className="art" /><div className="rays" /><motion.div className="num gold" style={{ y: numY }}>{no}</motion.div></>}
         <div className="sprockets left" /><div className="sprockets right" />
         <div className="sweep" />
       </div>
