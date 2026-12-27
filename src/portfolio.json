@@ -179,6 +179,10 @@
           "note": "I extended search from Lok Sabha to Rajya Sabha and added support for questions in two languages."
         },
         {
+          "title": "Travel Support Agent",
+          "note": "I used LangGraph to route travel questions to specialist agents and added a human approval step for sensitive requests."
+        },
+        {
           "title": "Corporate Decoder",
           "note": "I built a workflow that retries the internal search when evidence is weak before turning to the web."
         },
