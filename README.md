@@ -71,7 +71,3 @@ The build runs TypeScript checks and bundles the site into `dist/`. For a static
 - [Styles](src/styles.css) define the typography, lighting and responsive layout.
 - [Public assets](public) include the hero video, its fallback portrait, the About photo and project images. Update their paths in the media and project entries when replacing files.
 - [Screenshots](docs/screenshots) show the running site at 1440 Ã— 900 and 390 Ã— 844.
-
-## Credits
-
-Adapted from [Balbir Yadavâ€™s Cinematic Portfolio](https://github.com/Yadavbalbir/cinematic-portfolio) under the [MIT license](LICENSE).
