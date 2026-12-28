@@ -8,7 +8,7 @@ export interface Portfolio {
   about: { title: string; paragraphs: string[]; facts: { label: string; value: string }[] };
   projects: Project[];
   skills: { group: string; items: string[] }[];
-  experience: { period: string; role: string; place: string; points: string[]; projects?: { title: string; note: string }[] }[];
+  experience: { period: string; role: string; place: string; heading: string; summary: string; projects?: { title: string; note: string }[] }[];
   contact: { heading: string[]; text: string; email: string; links: { label: string; url: string }[] };
 }
 export const P = data as Portfolio;

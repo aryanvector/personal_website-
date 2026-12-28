@@ -155,25 +155,22 @@
       "period": "2007–2020",
       "role": "St. Xavier’s High School (ICSE)",
       "place": "Raipur",
-      "points": [
-        "I learned to ask how things work."
-      ]
+      "heading": "Learning to think for myself",
+      "summary": "Over thirteen years at St. Xavier’s, I learned to question assumptions, listen to different perspectives and take responsibility for my choices. As my English improved, I grew more confident speaking up in class and explaining how I reached a conclusion."
     },
     {
       "period": "2020–2022",
       "role": "Ryan International School (ICSE)",
       "place": "Raipur",
-      "points": [
-        "I started tracing how a twist of the throttle makes a motorcycle move."
-      ]
+      "heading": "My first lines of Python",
+      "summary": "At Ryan, I learned to trace a Python program line by line when the result surprised me. Around the same time, I discovered OpenAI and began exploring how neural networks learn from examples."
     },
     {
       "period": "2023–Present",
       "role": "Vellore Institute of Technology, Bhopal",
       "place": "Integrated M.Tech in Computer Science (Artificial Intelligence and Machine Learning)",
-      "points": [
-        "At VIT Bhopal, I put what I learned about AI and full-stack development into practice."
-      ],
+      "heading": "Building AI people can verify",
+      "summary": "After my Class 12 boards, I chose to study AI and machine learning at VIT Bhopal. As I began working with language models, I wanted to see the evidence behind their answers. I built JanSansad so readers could follow an answer back to the parliamentary record and check it for themselves.",
       "projects": [
         {
           "title": "JanSansad",
@@ -185,11 +182,11 @@
         },
         {
           "title": "Corporate Decoder",
-          "note": "I built a workflow that retries the internal search when evidence is weak before turning to the web."
+          "note": "I built an IT assistant that retries its search of internal guides when the evidence is weak, then checks the web if needed."
         },
         {
           "title": "CutLink",
-          "note": "I used Redis to look up destinations quickly and moved click analytics into background jobs with BullMQ."
+          "note": "I used Redis to speed up redirects and moved click analytics into background jobs so visitors could reach their destination without waiting."
         }
       ]
     }

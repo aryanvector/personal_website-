@@ -20,7 +20,8 @@ export function Experience() {
         <motion.div className="body" variants={{ hidden: { opacity: 0, x: 40 }, show: { opacity: 1, x: 0, transition: { duration: 1.1, ease: EASE, delay: 0.1 } } }}>
           <h3 className="silver">{j.role}</h3>
           <h4>{j.place}</h4>
-          <ul>{j.points.map((pt) => <li key={pt}>{pt}</li>)}</ul>
+          <h5 className="journey-heading">{j.heading}</h5>
+          <p className="journey-summary">{j.summary}</p>
           {j.projects?.length ? (
             <div className="college-projects">
               <h5>Projects during my degree</h5>
