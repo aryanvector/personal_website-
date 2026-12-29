@@ -1,8 +1,31 @@
 import { motion, useAnimationFrame, useMotionTemplate, useMotionValue, useSpring } from "framer-motion";
-import { useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import { P, num } from "../content";
 import { Magnetic } from "./Ambient";
 import { blurUp, inView, stagger } from "./motion";
+
+function EmailContact({ email }: { email: string }) {
+  const [status, setStatus] = useState("");
+  const reset = useRef<number | undefined>(undefined);
+  useEffect(() => () => window.clearTimeout(reset.current), []);
+
+  async function copyEmail() {
+    try {
+      await navigator.clipboard.writeText(email);
+      setStatus("Copied!");
+    } catch {
+      setStatus("Select the email address to copy it manually.");
+    }
+    window.clearTimeout(reset.current);
+    reset.current = window.setTimeout(() => setStatus(""), 3500);
+  }
+
+  return <motion.div className="email-contact" variants={blurUp}>
+    <a href={`mailto:${email}`}>{email}</a>
+    <button type="button" onClick={copyEmail}>Copy email</button>
+    <span role="status">{status}</span>
+  </motion.div>;
+}
 
 /** The headline waits in the dark; your cursor is the spotlight that reveals it in gold. */
 export function Contact() {
@@ -28,9 +51,10 @@ export function Contact() {
           <motion.h2 className="lit" aria-hidden style={{ WebkitMaskImage: mask, maskImage: mask }}>{heading}</motion.h2>
         </motion.div>
         <motion.p className="lead" variants={blurUp}>{P.contact.text}</motion.p>
-        {P.contact.email && <motion.div variants={blurUp}><Magnetic><a className="btn" href={`mailto:${P.contact.email}`}>{P.contact.email} <span className="arrow">↗</span></a></Magnetic></motion.div>}
+        {P.contact.email && <EmailContact email={P.contact.email} />}
         <motion.div className="links" variants={blurUp}>
-          {P.contact.links.map((l) => <Magnetic key={l.label}><a href={l.url} target={l.label === "Gmail" ? "_self" : "_blank"} rel="noreferrer">{l.label}</a></Magnetic>)}
+          {P.contact.links.map((l) => <Magnetic key={l.label}><a href={l.url} target="_blank" rel="noreferrer">{l.label}</a></Magnetic>)}
+          {P.contact.email && <Magnetic><a href={`https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(P.contact.email)}`}>Gmail</a></Magnetic>}
         </motion.div>
       </motion.div>
     </section>

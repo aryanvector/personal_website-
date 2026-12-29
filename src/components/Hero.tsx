@@ -10,23 +10,36 @@ export function Hero({ ready }: { ready: boolean }) {
   const reduceMotion = useReducedMotion();
   const [videoOk, setVideoOk] = useState(!!P.media.heroVideo);
   const video = useRef<HTMLVideoElement>(null);
-  const [soundOn, setSoundOn] = useState(false);
-  function toggleSound() {
-    const player = video.current;
-    if (!player) return;
-    player.muted = soundOn;
-    setSoundOn(!player.muted);
-    if (!player.muted) {
-      player.currentTime = 0;
-      player.play().catch(() => setSoundOn(false));
-    }
-  }
   // Start the walk-in when the letterbox opens, so nobody misses it behind the title card.
   useEffect(() => {
     const v = video.current;
     if (!ready || !v || reduceMotion) return;
-    v.muted = true;
-    v.play().catch(() => setVideoOk(false));
+    const events = new AbortController();
+    const options = { signal: events.signal, capture: true };
+    function enableSound() {
+      if (v && !v.ended && window.scrollY < window.innerHeight) {
+        v.muted = false;
+        v.play().catch(() => { v.muted = true; });
+      }
+      events.abort();
+    }
+    v.muted = false;
+    v.play().catch((error) => {
+      if (events.signal.aborted) return;
+      if (error.name !== "NotAllowedError") {
+        setVideoOk(false);
+        return;
+      }
+      // Keep the intro moving when the browser requires a gesture for audio.
+      v.muted = true;
+      window.addEventListener("click", enableSound, options);
+      window.addEventListener("keydown", enableSound, options);
+      v.addEventListener("ended", () => events.abort(), options);
+      v.play().catch(() => {
+        if (!events.signal.aborted) setVideoOk(false);
+      });
+    });
+    return () => events.abort();
   }, [ready, videoOk, reduceMotion]);
   const { scrollY } = useScroll();
   const lift = useTransform(scrollY, [0, 700], [0, -120]);
@@ -37,7 +50,7 @@ export function Hero({ ready }: { ready: boolean }) {
   return <section className="hero" id="top">
     <motion.div className="hero-media" style={{ scale: zoom }}>
       {videoOk && !reduceMotion
-        ? <video ref={video} muted={!soundOn} onEnded={() => setSoundOn(false)} playsInline preload="auto" loop={!!P.media.heroVideoLoop}
+        ? <video ref={video} playsInline preload="auto" loop={!!P.media.heroVideoLoop}
             poster={P.media.heroPoster || P.media.heroImage || undefined} onError={() => setVideoOk(false)}>
             <source src={P.media.heroVideo} type="video/mp4" onError={() => setVideoOk(false)} />
           </video>
@@ -67,11 +80,6 @@ export function Hero({ ready }: { ready: boolean }) {
       <motion.div className="ctas" variants={blurUp}>
         <a className="btn" href="#work">View projects <span className="arrow">↗</span></a>
         <a className="btn ghost" href="#contact">Contact</a>
-        {ready && videoOk && !reduceMotion && (
-          <button type="button" className="sound-toggle" onClick={toggleSound}>
-            {soundOn ? "Mute" : "Replay with sound"}
-          </button>
-        )}
         {P.media.resume && <a className="btn ghost" href={P.media.resume} target="_blank" rel="noreferrer">Resume <span className="arrow">↓</span></a>}
       </motion.div>
     </motion.div>

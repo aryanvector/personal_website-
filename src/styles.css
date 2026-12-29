@@ -202,6 +202,14 @@ html.lenis, html.lenis body { height: auto; }
 .contact h2 { font: 400 clamp(64px, 12vw, 190px)/0.84 var(--display); margin: 26px 0 0; text-transform: uppercase; }
 .contact h2 span { display: block; }
 .contact .lead { font: 300 15px/1.9 var(--sans); color: var(--muted); margin: 30px 0 36px; }
+.email-contact { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 12px 20px; position: relative; }
+.email-contact a { font-size: clamp(16px, 2vw, 22px); user-select: all; padding: 10px 0; }
+.email-contact button { min-height: 44px; padding: 0 18px; border: 1px solid var(--gold-2); background: transparent; color: var(--gold-1); font: 500 11px var(--sans); text-transform: uppercase; letter-spacing: .14em; }
+.email-contact button:is(:hover,:focus-visible) { color: var(--bg); background: var(--gold-1); }
+.email-contact a:hover { color: var(--gold-1); }
+.email-contact [role="status"] { position: absolute; top: calc(100% + 8px); width: 100%; font-size: 13px; color: var(--gold-1); }
+body.has-cursor .email-contact :is(a,button) { cursor: pointer; }
+body:has(.email-contact:hover) .cursor { visibility: hidden; }
 .contact .links { display: flex; flex-wrap: wrap; justify-content: center; gap: clamp(20px, 4vw, 54px); margin-top: 48px; }
 .contact .links a { font: 400 11px/1 var(--sans); letter-spacing: 0.3em; text-transform: uppercase; color: #c4b5a5; position: relative; padding: 6px 0; transition: color .3s; }
 .contact .links a::after { content: ""; position: absolute; left: 0; bottom: 0; height: 1px; width: 0; background: var(--gold); transition: width .3s; }
@@ -279,7 +287,6 @@ html.lenis, html.lenis body { height: auto; }
 .hero .hero-name { margin-bottom: 16px; }
 .hero h1 { font-size: min(10vw, 16svh, 146px); }
 .hero .ctas { align-items: center; gap: 12px; }
-.sound-toggle { background: transparent; border: 0; padding: 12px 4px; color: var(--gold-1); font: 500 11px var(--sans); text-decoration: underline; text-underline-offset: 4px; }
 .card .outcome { font: 500 17px/1.4 var(--sans); color: var(--gold-1); margin: 0 0 12px; }
 @media (max-width: 860px) {
   .hero h1 { font-size: min(18vw, 10svh); }
