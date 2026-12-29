@@ -150,7 +150,67 @@
       ]
     }
   ],
-  "certifications": [],
+  "certifications": [
+    {
+      "title": "Breaking and Securing AI: Adversarial Attacks, Deepfakes, and Healthcare Systems",
+      "issuer": "National Institute of Technology Raipur",
+      "issued": "Jun 2026",
+      "image": "/certificates/nit-raipur-ai-security.webp"
+    },
+    {
+      "title": "Artificial Intelligence Fundamentals",
+      "issuer": "IBM SkillsBuild",
+      "issued": "Jun 2026",
+      "image": "/certificates/ibm-ai-fundamentals.webp",
+      "verify": "https://www.credly.com/badges/e70632c4-97c4-4119-bd6f-b141743a1f28/linked_in_profile"
+    },
+    {
+      "title": "AI For Everyone",
+      "issuer": "DeepLearning.AI",
+      "issued": "Jun 2026",
+      "image": "/certificates/ai-for-everyone.webp",
+      "verify": "https://www.coursera.org/account/accomplishments/records/5NZOUZ9DBMKW"
+    },
+    {
+      "title": "AI for All: From Basics to GenAI Practice",
+      "issuer": "NVIDIA",
+      "issued": "May 2026",
+      "image": "/certificates/nvidia-ai-for-all.webp"
+    },
+    {
+      "title": "Python Essentials 1",
+      "issuer": "Cisco Networking Academy",
+      "issued": "May 2026",
+      "image": "/certificates/python-essentials-1.webp",
+      "verify": "https://www.credly.com/badges/9d33bba7-a4f3-493d-881e-85a514256ef0/linked_in_profile"
+    },
+    {
+      "title": "Python Essentials 2",
+      "issuer": "Cisco Networking Academy",
+      "issued": "May 2026",
+      "image": "/certificates/python-essentials-2.webp",
+      "verify": "https://www.credly.com/badges/cc4fe0ee-2059-4d5e-9fdf-4de0a737761b/linked_in_profile"
+    },
+    {
+      "title": "The Ultimate Job Ready Data Science Course",
+      "issuer": "Code with Harry",
+      "issued": "Sep 2025",
+      "image": "/certificates/data-science.webp"
+    },
+    {
+      "title": "Fundamentals of Machine Learning and Artificial Intelligence",
+      "issuer": "Amazon Web Services (AWS)",
+      "issued": "Jul 2025",
+      "image": "/certificates/aws-ml-ai.webp"
+    },
+    {
+      "title": "Applied Machine Learning in Python",
+      "issuer": "University of Michigan",
+      "issued": "Dec 2024",
+      "image": "/certificates/michigan-applied-ml.webp",
+      "verify": "https://www.coursera.org/account/accomplishments/records/IKEZRYMZ6RHQ"
+    }
+  ],
   "experience": [
     {
       "period": "2007–2020",
