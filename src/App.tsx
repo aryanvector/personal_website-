@@ -4,6 +4,7 @@ import { P } from "./content";
 import { About } from "./components/About";
 import { Ambient } from "./components/Ambient";
 import { Marquee } from "./components/Marquee";
+import { Certifications } from "./components/Certifications";
 import { Contact } from "./components/Contact";
 import { Cursor } from "./components/Cursor";
 import { Experience } from "./components/Experience";
@@ -42,6 +43,7 @@ export default function App() {
       <About />
       {P.projects.length > 0 && <Marquee items={P.projects.map((p) => p.title)} />}
       {P.projects.length > 0 && <Projects />}
+      <Certifications />
       {P.experience.length > 0 && <Experience />}
       {P.skills.length > 0 && <Skills />}
       <Contact />

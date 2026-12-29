@@ -8,11 +8,12 @@ export interface Portfolio {
   about: { title: string; paragraphs: string[]; facts: { label: string; value: string }[] };
   projects: Project[];
   skills: { group: string; items: string[] }[];
+  certifications: { title: string; issuer: string; year: string; url: string }[];
   experience: { period: string; role: string; place: string; heading: string; summary: string; projects?: { title: string; note: string }[] }[];
   contact: { heading: string[]; text: string; email: string; links: { label: string; url: string }[] };
 }
 export const P = data as Portfolio;
 
-const ORDER = ["about", P.projects.length && "work", P.experience.length && "journey", P.skills.length && "skills", "contact"].filter(Boolean);
+const ORDER = ["about", P.projects.length && "work", "certifications", P.experience.length && "journey", P.skills.length && "skills", "contact"].filter(Boolean);
 /** "01", "02"... for the sections that are shown, so hiding one keeps the numbering clean. */
 export const num = (id: string) => String(ORDER.indexOf(id) + 1).padStart(2, "0");

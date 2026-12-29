@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 
-const LINKS = [["About", "#about"], ["Work", "#work"], ["Journey", "#journey"], ["Skills", "#skills"], ["Contact", "#contact"]];
+const LINKS = [["About", "#about"], ["Work", "#work"], ["Certifications", "#certifications"], ["Journey", "#journey"], ["Skills", "#skills"], ["Contact", "#contact"]];
 
 export function Nav({ brand, hide = [] }: { brand: string; hide?: (string | false)[] }) {
   const [scrolled, setScrolled] = useState(false);
