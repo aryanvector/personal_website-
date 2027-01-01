@@ -3,7 +3,7 @@ import data from "./portfolio.json";
 // Everything on the page comes from portfolio.json. Edit that file, not the components.
 export interface Project { title: string; tag: string; year: string; outcome: string; description: string; stack: string[]; link: string; demo?: string; diagram?: boolean; image: string }
 export interface Portfolio {
-  name: string; brand: string; headline: string[]; roles: string[]; intro: string; tagline: string[]; signature: string;
+  name: string; brand: string; headline: string[]; institution: string; roles: string[]; intro: string; tagline: string[]; signature: string;
   media: { heroVideo: string; heroPoster?: string; heroVideoLoop?: boolean; heroImage: string; photo: string; resume: string };
   about: { title: string; paragraphs: string[]; facts: { label: string; value: string }[] };
   projects: Project[];

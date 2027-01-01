@@ -98,8 +98,9 @@ html.lenis, html.lenis body { height: auto; }
 .hero-content { position: relative; z-index: 2; height: 100%; display: flex; flex-direction: column; justify-content: center; padding: 90px var(--pad) 60px; max-width: 760px; }
 .hero h1 { margin: 0; font: 400 clamp(64px, 10.5vw, 150px)/0.84 var(--display); letter-spacing: -0.005em; text-transform: uppercase; }
 .hero h1 span { display: block; filter: drop-shadow(0 8px 26px rgba(0, 0, 0, 0.8)); }
-.hero .roles { margin: 22px 0 0; font: 400 11px/1.8 var(--sans); letter-spacing: 0.28em; text-transform: uppercase; color: #c4b29e; }
-.hero .roles i { font-style: normal; color: var(--gold-3); margin: 0 10px; }
+.hero .roles { margin: 22px 0 0; font: 500 clamp(12px, 1.1vw, 15px)/1.6 var(--sans); letter-spacing: .16em; text-transform: uppercase; color: #c4b29e; }
+.hero .institution { display: block; margin-bottom: 4px; font-size: 1.1em; color: var(--gold-1); text-wrap: balance; }
+.hero .roles i { font-style: normal; color: var(--gold-2); margin: 0 .65em; }
 .hero .intro-text { margin: 16px 0 30px; font: 300 14px/1.85 var(--sans); color: var(--muted); max-width: 470px; letter-spacing: 0.02em; }
 .hero .ctas { display: flex; flex-wrap: wrap; gap: 16px; }
 .hero .quote { position: absolute; z-index: 2; right: var(--pad); bottom: 14vh; text-align: left; }
@@ -290,7 +291,7 @@ body:has(.email-contact:hover) .cursor { visibility: hidden; }
 .card .outcome { font: 500 17px/1.4 var(--sans); color: var(--gold-1); margin: 0 0 12px; }
 @media (max-width: 860px) {
   .hero h1 { font-size: min(18vw, 10svh); }
-  .hero .roles { letter-spacing: .14em; margin-top: 14px; }
+  .hero .roles { font-size: clamp(12px, 3.3vw, 14px); letter-spacing: .06em; margin-top: 14px; }
   .hero .intro-text { margin: 10px 0 16px; line-height: 1.5; }
   .hero .ctas .btn { padding: 14px 15px; letter-spacing: .14em; }
   .hero-content { padding-bottom: 36px; }

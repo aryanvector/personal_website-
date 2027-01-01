@@ -74,6 +74,7 @@ export function Hero({ ready }: { ready: boolean }) {
       </motion.h1>
       <motion.p className="hero-subtitle" variants={blurUp}>{P.tagline.join(" ")}</motion.p>
       <motion.p className="roles" variants={blurUp}>
+        <span className="institution">{P.institution}</span>
         {P.roles.map((r, i) => <span key={r}>{i > 0 && <i>•</i>}{r}</span>)}
       </motion.p>
       <motion.p className="intro-text" variants={blurUp}>{P.intro}</motion.p>
